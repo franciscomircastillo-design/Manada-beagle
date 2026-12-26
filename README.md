@@ -8,6 +8,10 @@ Cada 10 niveles hay un desafío (300 en total), y se van alternando tres tipos:
 - **Paseo de la manada:** junta cachorros en una fila cada vez más larga y llévalos a la casa sin chocar.
 - **Fiesta de piezas:** combina piezas para liberar a los beagles.
 
+Las ayudas son limitadas: se parte con 3 pistas y 3 olfateos, se ganan más al superar desafíos y se pueden juntar hasta 9 de cada una.
+
+Los personajes son caricaturas 2D dibujadas con código en tiempo real (`caricatura.js`), sin cuadros de imagen, para que se muevan de forma continua.
+
 Es una app web estática. Al publicarla (por ejemplo con GitHub Pages), ábrela en Safari y usa **Compartir → Agregar a inicio**.
 
 ## Créditos de sonido
